@@ -1,0 +1,7 @@
+[bitchord-desktop]
+name=BitChord Desktop (Stable)
+baseurl=https://pkg-bitchord.efzyn.my.id/rpm/stable
+enabled=1
+gpgcheck=1
+repo_gpgcheck=1
+gpgkey=https://pkg-bitchord.efzyn.my.id/KEY.gpg

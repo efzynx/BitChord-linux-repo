@@ -1,0 +1,41 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: amd64
+Codename: beta
+Components: main
+Date: Thu, 03 Dec 2026 06:01:47 +0000
+Description: BitChord Desktop Linux APT Repository (beta)
+Label: BitChord Desktop (beta)
+Origin: BitChord Desktop
+Suite: beta
+MD5Sum:
+ 7d705bd58a458788415745f7f881c1d7              217 Release
+ 2fafb1e9f837a0c3c2890a0182df47ae              768 main/binary-amd64/Packages
+ 118c92e0eb5daa5150940a007a43b6fd              505 main/binary-amd64/Packages.gz
+SHA1:
+ 77ee684473df1cd05a891afbc2ca4cff99dc7ccd              217 Release
+ 352da6ebf454811ebffe435fff1f6b1c6cc08705              768 main/binary-amd64/Packages
+ c41b3ef89f0a5db26d10379e054349c23ba53e79              505 main/binary-amd64/Packages.gz
+SHA256:
+ 75224ab40eae96f486de36baa7b2dcf35d2029873cce025926a2ed9ca347b849              217 Release
+ 44e6026bd08643a9d8656fe7f0359f4888e67ae9b9ad19f417df1c5621d97bb2              768 main/binary-amd64/Packages
+ ce4f3fa565ec7b847f32a381586518bd0a4e90a1bcec2a4e6808b4f3a279a7d7              505 main/binary-amd64/Packages.gz
+SHA512:
+ a1c5afca29f2b3075ed667bc48c892030002c82a87c4f5df1866d848369c699f1c59b95b1faf4dc002f8a2e86f5ea5c03db47cf309afaecfabb8ac9f1d35eded              217 Release
+ abf838eac2457f865f4f5257b7189f680e6179182f4aef6caa50fc07b9122448e4209357e4a6d43720092651ec3930ee287c5fe4c22af7d46a54dea5951d2ef5              768 main/binary-amd64/Packages
+ 1a1cab66bffda43bc53fe7c226caec3a07f89267242f338b64c832abcd5ae3d7b98b77aa9a3c85283affa5892d3590c1ab4ccb964cd1088ffd1f43190da1ba3e              505 main/binary-amd64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iQGzBAEBCgAdFiEEDrSghhheTlrkC4+UATLKm+4L5vIFAmsRBcsACgkQATLKm+4L
+5vKgqwwAjb65r3d4fOD6puyjXZU5uUGjHPSuhO4MVStRS7PnRfAuZ2lpeyWgwLu+
+PgNkh10i9bRl0c72Uxp33i1Fa9qKcvo1ZFPo0AOnjMVon0jVpmMiqnkTUCa8IfyE
+NMyPItuDNYg57SrUo4BIv8Y297NCAFDhJkm6sWbjLWNwRhko86N7+YwncXP2p9bV
+Oi8rwpBCy/fOK05qyV39gix1ca8O1BJ4yK0zhcxEvma1MZsgf1SOit+uyEFNm1vK
+ZIJNUYCK1wiJH4JrQWe+K7Fs95CfTrZgBsfGR/FFxN1ZUgR412woT/ea9PnMr5RS
+vOxs9/U/dhdKLZAxbloQx8p7QKF0Bri3s2j8kL6IO+/F/jYPlCj8lWCJmLmdLCTe
+77EdchVUVAFLMxglVsTBKbu198IOqEnoP6JUtslqjuQ1C43j44FZni8mfWHS02pp
+pXyUlSC6hdHxLfLau8+tdu5ai/rHqf9LeF8WeZ8VbBb5bL99umc/hQAQg2bMGJJx
+r2g/t5eG
+=D2oG
+-----END PGP SIGNATURE-----

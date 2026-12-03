@@ -1,0 +1,24 @@
+Architectures: amd64
+Codename: stable
+Components: main
+Date: Thu, 03 Dec 2026 06:01:42 +0000
+Description: BitChord Desktop Linux APT Repository (stable)
+Label: BitChord Desktop (stable)
+Origin: BitChord Desktop
+Suite: stable
+MD5Sum:
+ 310b74c5947e37baf3036ef7af70f5d6              225 Release
+ 2fafb1e9f837a0c3c2890a0182df47ae              768 main/binary-amd64/Packages
+ 118c92e0eb5daa5150940a007a43b6fd              505 main/binary-amd64/Packages.gz
+SHA1:
+ 8f6d01eb9ef8ec521661f4c453246fb14e616620              225 Release
+ 352da6ebf454811ebffe435fff1f6b1c6cc08705              768 main/binary-amd64/Packages
+ c41b3ef89f0a5db26d10379e054349c23ba53e79              505 main/binary-amd64/Packages.gz
+SHA256:
+ 66cb289bd8d3f3c99ffb289f08bff64b2e62c553971f84686b18341348271e15              225 Release
+ 44e6026bd08643a9d8656fe7f0359f4888e67ae9b9ad19f417df1c5621d97bb2              768 main/binary-amd64/Packages
+ ce4f3fa565ec7b847f32a381586518bd0a4e90a1bcec2a4e6808b4f3a279a7d7              505 main/binary-amd64/Packages.gz
+SHA512:
+ d864df60fcbd938ea8dc7dd486e34eabe1aef2932046ab7979e8d2bd5032db8dceecd22afe96a56b8426c5ba18d655a9ea3f4c9c63dff77738d9a243bb7fea4f              225 Release
+ abf838eac2457f865f4f5257b7189f680e6179182f4aef6caa50fc07b9122448e4209357e4a6d43720092651ec3930ee287c5fe4c22af7d46a54dea5951d2ef5              768 main/binary-amd64/Packages
+ 1a1cab66bffda43bc53fe7c226caec3a07f89267242f338b64c832abcd5ae3d7b98b77aa9a3c85283affa5892d3590c1ab4ccb964cd1088ffd1f43190da1ba3e              505 main/binary-amd64/Packages.gz

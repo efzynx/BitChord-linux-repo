@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>BitChord Desktop Linux Package Repository</title>
+  <style>
+    :root { color-scheme: dark; --bg:#0b0c12; --card:#141621; --edge:#262938; --fg:#f4f5f8; --muted:#9aa1b6; --accent:#5ec2f2; }
+    body { margin:0; font:15px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif; background:var(--bg); color:var(--fg); padding:40px 20px; }
+    main { max-width:860px; margin:0 auto; }
+    h1 { margin:0 0 6px; font-size:28px; }
+    p.sub { color:var(--muted); margin:0 0 28px; }
+    .card { background:var(--card); border:1px solid var(--edge); border-radius:14px; padding:18px 20px; margin-bottom:16px; }
+    h2 { margin:0 0 10px; font-size:18px; color:var(--accent); }
+    pre { margin:10px 0 0; padding:12px 14px; background:#090a10; border:1px solid var(--edge); border-radius:10px; overflow:auto; font-size:13px; }
+    code { font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>BitChord Desktop — Linux Package Repository</h1>
+  <p class="sub">Stable: <code>1.10.2</code> &nbsp;|&nbsp; Beta / RC: <code>1.10.2</code></p>
+
+  <div class="card">
+    <h2>Debian / Ubuntu / Linux Mint / Pop!_OS (APT)</h2>
+    <pre><code>curl -fsSL https://pkg-bitchord.efzyn.my.id/KEY.gpg | sudo gpg --dearmor -o /usr/share/keyrings/bitchord-desktop.gpg
+echo "deb [arch=amd64 signed-by=/usr/share/keyrings/bitchord-desktop.gpg] https://pkg-bitchord.efzyn.my.id stable main" | sudo tee /etc/apt/sources.list.d/bitchord-desktop.list
+sudo apt update && sudo apt install bitchord</code></pre>
+    <p class="sub" style="margin:10px 0 0">For Beta / RC testing (e.g. 1.10.1-rc.1), replace <code>stable</code> with <code>beta</code>.</p>
+  </div>
+
+  <div class="card">
+    <h2>Fedora / RHEL / openSUSE (DNF)</h2>
+    <pre><code>sudo curl -fsSL https://pkg-bitchord.efzyn.my.id/bitchord.repo -o /etc/yum.repos.d/bitchord-desktop.repo
+sudo dnf install bitchord</code></pre>
+    <p class="sub" style="margin:10px 0 0">For Beta / RC channel, use <code>https://pkg-bitchord.efzyn.my.id/bitchord-beta.repo</code>.</p>
+  </div>
+
+  <div class="card">
+    <h2>Arch Linux / CachyOS / EndeavourOS / Manjaro (AUR &amp; Pacman)</h2>
+    <pre><code>yay -S bitchord-desktop-bin
+# or paru -S bitchord-desktop-bin
+# or install .pkg.tar.zst directly from GitHub Releases:
+sudo pacman -U bitchord-&lt;version&gt;-1-x86_64.pkg.tar.zst</code></pre>
+  </div>
+</main>
+</body>
+</html>

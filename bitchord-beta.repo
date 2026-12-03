@@ -1,0 +1,7 @@
+[bitchord-desktop-beta]
+name=BitChord Desktop (Beta / RC)
+baseurl=https://pkg-bitchord.efzyn.my.id/rpm/beta
+enabled=1
+gpgcheck=1
+repo_gpgcheck=1
+gpgkey=https://pkg-bitchord.efzyn.my.id/KEY.gpg
