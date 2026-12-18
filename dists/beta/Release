@@ -1,0 +1,24 @@
+Architectures: amd64
+Codename: beta
+Components: main
+Date: Fri, 18 Dec 2026 14:44:31 +0000
+Description: BitChord Desktop Linux APT Repository (beta)
+Label: BitChord Desktop (beta)
+Origin: BitChord Desktop
+Suite: beta
+MD5Sum:
+ 902bed607247c6c87f4b1dbe3a1e79ba              217 Release
+ 6ef2e3da7ae6a13f59101f82afe43edc              771 main/binary-amd64/Packages
+ 5d6d973f7db592e688038cc33453b405              504 main/binary-amd64/Packages.gz
+SHA1:
+ dbb9406e42f7525f067bf871f474c202f1f4fd99              217 Release
+ 45a6d5b6d5fb9f686b69b90a2474068428b7a83e              771 main/binary-amd64/Packages
+ 1db6f7bff25a27b5045473290502b8d79cbb8c85              504 main/binary-amd64/Packages.gz
+SHA256:
+ df7673f6a58aad2914f0ba66a982818559a00d911d3e981731bf585b356692ba              217 Release
+ b735094b3a089b17da8e29a679041249d3c7702ebd167d61451c3f6a9796c586              771 main/binary-amd64/Packages
+ a88dde77d53e760dd9d767cbd6218535dd2181b6349673047bedd001f6d704a8              504 main/binary-amd64/Packages.gz
+SHA512:
+ ed566591927bb89e2291d737afd778a6b11fdde1e6b9cb74cece50f28b0c4e3617787c59219d2ab9608abcbd606114aeb8d98698e92788724e7c8670b5ee3c5e              217 Release
+ 43f112f2b48ebbf9709bba68019e3d73ccbf97865c02a2ca3fdff1742b452b337f6ddf47679980a727b7ea5e1879fa446b9d07fd896f1f063864852d8ea2e68a              771 main/binary-amd64/Packages
+ 3a55e07f98d5ffc2da883f59bd88803cf6f17b2b7a3f8b414c2aa3425d0a0d2cd3c4f9556715c4fbb84176a3bbf621839e1aeb97763925c666c6550c5e60d3f0              504 main/binary-amd64/Packages.gz

@@ -1,0 +1,17 @@
+Package: bitchord
+Version: 1.11.12
+Architecture: amd64
+Maintainer: efzynx <efzynx@users.noreply.github.com>
+Installed-Size: 418953
+Depends: libasound2t64, libbrotli1, libbz2-1.0, libc6, libexpat1, libfontconfig1, libfreetype6, libgcc-s1, libgl1, libglvnd0, libglx0, libpng16-16t64, libstdc++6, libx11-6, libxau6, libxcb1, libxdmcp6, libxext6, libxi6, libxrender1, libxtst6, xdg-utils, zlib1g
+Provides: bitchord
+Filename: pool/v1.11.12/bitchord_1.11.12_amd64.deb
+Size: 270753416
+MD5sum: db96e0eccbfbc1a6f29383d5210d6eb2
+SHA1: 2502bd37535d5493ef3ceb3588d8fe13d732a0c9
+SHA256: 756e31ba85244e3708b60d12613e209bab3ef0653ecfd7452c572cee1fd08619
+Section: sound
+Priority: optional
+Homepage: https://github.com/efzynx/BitChord-Desktop
+Description: Aesthetic YouTube Music client
+

@@ -1,0 +1,41 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: amd64
+Codename: stable
+Components: main
+Date: Fri, 18 Dec 2026 14:44:27 +0000
+Description: BitChord Desktop Linux APT Repository (stable)
+Label: BitChord Desktop (stable)
+Origin: BitChord Desktop
+Suite: stable
+MD5Sum:
+ 0a03037c3bd5000893d0a75d479cdd3c              225 Release
+ 6ef2e3da7ae6a13f59101f82afe43edc              771 main/binary-amd64/Packages
+ 5d6d973f7db592e688038cc33453b405              504 main/binary-amd64/Packages.gz
+SHA1:
+ c0ade0a163f55ff23d92b729a92c538aa4a11cc4              225 Release
+ 45a6d5b6d5fb9f686b69b90a2474068428b7a83e              771 main/binary-amd64/Packages
+ 1db6f7bff25a27b5045473290502b8d79cbb8c85              504 main/binary-amd64/Packages.gz
+SHA256:
+ 01b4bedfaba574e75be90fbaa7e4d32244ba2aa22b27776a936ca7b926908276              225 Release
+ b735094b3a089b17da8e29a679041249d3c7702ebd167d61451c3f6a9796c586              771 main/binary-amd64/Packages
+ a88dde77d53e760dd9d767cbd6218535dd2181b6349673047bedd001f6d704a8              504 main/binary-amd64/Packages.gz
+SHA512:
+ e78bb63772d51620607ebda3df85373e4122a055741ce808833b0e3f25ca252061e5c89346b1f3ee749f993f25e7f34786d1bbfd5c0e5c1a130dc1be2ad340ec              225 Release
+ 43f112f2b48ebbf9709bba68019e3d73ccbf97865c02a2ca3fdff1742b452b337f6ddf47679980a727b7ea5e1879fa446b9d07fd896f1f063864852d8ea2e68a              771 main/binary-amd64/Packages
+ 3a55e07f98d5ffc2da883f59bd88803cf6f17b2b7a3f8b414c2aa3425d0a0d2cd3c4f9556715c4fbb84176a3bbf621839e1aeb97763925c666c6550c5e60d3f0              504 main/binary-amd64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iQGzBAEBCgAdFiEEDrSghhheTlrkC4+UATLKm+4L5vIFAmslRswACgkQATLKm+4L
+5vLc0gv/dGtsPVHlTJSknKzeCeXClwQTYCXTiIkBStuvPc45CmP0WjjqXT8OX9pG
+ILzF4xEe4ymoKMSm6uFbjHGED1GQlNgnyClAlhZeqDMKLHHgFetF6GsRNoNdTFFp
+K/KXHl7UKGwoNA36dLyQBhjUteOB5OAqj4ICxyEwKLCpMlTc1qwEMCQdutXE1yz0
+jUXlL1dvHpob9VxDBe6yNPdDB2UbQZyGuxbOMDKfKYJkcS6NzoMSFOq2PAtpR7J0
+wimw0Nz3Grv3F991DGPZxiioyAedZ2BgdzcxTTD4cMyRtHXub4/5wzp5ejkWZDG1
+YZ+z9r5ArrQ5d7G9ju9KAoNv9Jw9qcgXkv0BsSajIW98nf5RGWDg7huUQt4DXybK
+UlZM26LwTn7eaxtSvlZySSHljCTHzFF2L45UavZfGw4nocvCRI/lPduQyELHH2ag
+AClMaqg/1lJ3FSdFeqfBWXwUICU96wsqbfbK8pHa8mtlqrS52BjgDUCBYTGsw8HY
+4zgp9VO/
+=Azh8
+-----END PGP SIGNATURE-----
